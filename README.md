@@ -7,6 +7,4 @@ A Figma-based UI/UX design for an Online Course Registration System featuring th
 
 [Click here to view and interact with the prototype](FIGMA_LINK: https://www.figma.com/design/w8VSRAVv4nnsfnEJ36ovz4/Online-Course-Registration-System--Group-1-?node-id=0-1&p=f&t=RiqgrhlA2txYCwnJ-0)
 
-## Original Figma File
 
-Download Figma-Original.fig to access the editable design.
